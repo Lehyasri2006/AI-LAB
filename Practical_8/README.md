@@ -1,11 +1,11 @@
 # Practical 8
-Practical 8: Mini AI Application – Text Classification
+# Practical 8: Mini AI Application – Text Classification
 
-Aim
+## Aim
 
 To develop a mini AI application for text classification using Machine Learning and understand its ethical and explainability considerations.
 
-Algorithm
+## Algorithm
 
 1. Import the required libraries from Scikit-learn.
 2. Prepare the training dataset containing positive and negative sentences.
@@ -16,58 +16,63 @@ Algorithm
 7. Predict whether the sentence is Positive or Negative.
 8. Display the classification result and prediction probabilities.
 
-Technologies Used
+## Technologies Used
 
 - Python 3
 - Scikit-learn
 - CountVectorizer
 - Multinomial Naive Bayes
 
-Features
+## Features
 
 - Accepts text input from users.
 - Classifies text into Positive or Negative categories.
 - Uses Machine Learning for prediction.
 - Displays prediction probabilities.
 
-Installation
+## Installation
 
+```bash
 pip install scikit-learn
+```
 
-How to Run
+## How to Run
 
+```bash
 python Mini_AI_Text_Classification.py
+```
 
-Sample Input
+## Sample Input
 
+```text
 Enter a sentence: I love this product
+```
 
-Sample Output
+## Sample Output
 
-AI Text Classification Application
-----------------------------------
-
+```text
 Classification Result: Positive
+```
 
-Ethical Considerations
+## Ethical Considerations
 
 1. Privacy: Protect user-entered information.
-2. Bias: Use balanced and representative training data.
-3. Fairness: Avoid unfair classification of different opinions.
-4. Transparency: Inform users that predictions are AI-generated.
+2. Bias: Use balanced training data.
+3. Fairness: Avoid unfair classification.
+4. Transparency: Inform users about AI predictions.
 5. Accuracy: Predictions may sometimes be incorrect.
 
-Explainability Considerations
+## Explainability Considerations
 
 - Uses word frequency to understand text patterns.
 - Displays prediction probabilities.
 - Uses an understandable classification algorithm.
 - Predictions should be interpreted with caution.
 
-Result
+## Result
 
-Successfully developed a mini AI text classification application using Python and Scikit-learn, along with an analysis of ethical and explainability considerations.
+Successfully developed a mini AI text classification application using Python and Scikit-learn.
 
-Conclusion
+## Conclusion
 
-This practical demonstrates the use of Artificial Intelligence in text classification and highlights the importance of fairness, transparency, privacy, and explainability.
+This practical demonstrates AI-based text classification and the importance of fairness, transparency, privacy, and explainability.
